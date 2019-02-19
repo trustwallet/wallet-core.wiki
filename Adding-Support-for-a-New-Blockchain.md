@@ -6,6 +6,14 @@ Don't just dump an existing codebase in the repo: the code needs to follow the c
 
 Write unit tests. The tests should be put in `tests/X` where `X` is the name of the blockchain. All C++ code needs to be unit tested. Make sure the tests pass by running `build/tests/tests` after building. Make this the first commit of your PR.
 
+### Address encoding/decoding
+
+The first step is to support the address format specific to the blockchain. Make sure you can parse a string representation of an address and detect invalid addresses. Write unit tests for this. Also make sure that you can derive an address string from a private key. Write unit tests for this as well.
+
+### Transaction signing
+
+The second step is supporting signing of transactions. Make sure you can generate a valid signature and a valid signed and encoded transaction. Write a unit tests for this.
+
 ## C Interface
 
 After your are satisfied with your C++ implementation write a C interface for it. The C interface needs to be as small as possible so that clients don't need to worry about implementation details. If you are implementing blockchain `X` create a `TWXAddress.h` to handle addresses associated to the blockchain and `TWXSigner.h` to handle transaction signing. Try reusing existing Protobuf models, in particular `Bitcoin::SigningInput` and `Bitcoin::SigningOutput`.
