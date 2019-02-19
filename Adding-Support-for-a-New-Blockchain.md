@@ -34,6 +34,8 @@ class Address {
 }} // namespace
 ```
 
+Replace `Blockchain` with the actual blockchain name.
+
 At minimum the address needs a string validation static method, a string constructor, and a constructor from a public key. Make sure you can parse a string representation of an address and detect invalid addresses. Write unit tests for this. Also make sure that you can derive an address string from a private key. Write unit tests for this as well.
 
 For an example of this have a look at Tendermint's [Addres.h](https://github.com/TrustWallet/wallet-core/blob/master/src/Tendermint/Address.h) and [Address.cpp](https://github.com/TrustWallet/wallet-core/blob/master/src/Tendermint/Address.cpp).
