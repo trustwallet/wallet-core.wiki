@@ -2,7 +2,7 @@
 
 Start by implementing the required functionality in C++. The code should be put in the `src/X` folder where `X` is the name of the Blockchain.
 
-Don't just dump an existing codebase in the repo: the code needs to follow the code style and use existing hashing as cryptographic functionality if possible. Adding new dependencies is something we want to avoid at all costs. We want to keep the codebase and the binary library as small as possible.
+Don't just dump an existing codebase in the repo: the code needs to follow the code style and use existing hashing and cryptographic functionality if possible. Adding new dependencies is something we want to avoid at all costs. We want to keep the codebase and the binary library as small as possible.
 
 ### Address encoding/decoding
 
