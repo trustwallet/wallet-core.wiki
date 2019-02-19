@@ -4,6 +4,8 @@ Start by implementing the required functionality in C++. The code should be put 
 
 Don't just dump an existing codebase in the repo: the code needs to follow the code style and use existing hashing and cryptographic functionality if possible. Adding new dependencies is something we want to avoid at all costs. We want to keep the codebase and the binary library as small as possible.
 
+If you do need to add a new cryptographic function or other building block please do so as a separate PR from the blockchain implementation.
+
 ### Address encoding/decoding
 
 The first step is to support the address format specific to the blockchain. Create `src/Blockchain/Address.h` and `src/Blockchain/Address.cpp` where `Blockchain ` is the blockchain name. Put this in the header file:
