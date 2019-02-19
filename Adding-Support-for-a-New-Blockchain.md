@@ -4,8 +4,6 @@ Start by implementing the required functionality in C++. The code should be put 
 
 Don't just dump an existing codebase in the repo: the code needs to follow the code style and use existing hashing as cryptographic functionality if possible. Adding new dependencies is something we want to avoid at all costs. We want to keep the codebase and the binary library as small as possible.
 
-Write unit tests. The tests should be put in `tests/X` where `X` is the name of the blockchain. All C++ code needs to be unit tested. Make sure the tests pass by running `build/tests/tests` after building. Make this the first commit of your PR.
-
 ### Address encoding/decoding
 
 The first step is to support the address format specific to the blockchain. Make sure you can parse a string representation of an address and detect invalid addresses. Write unit tests for this. Also make sure that you can derive an address string from a private key. Write unit tests for this as well.
@@ -13,6 +11,12 @@ The first step is to support the address format specific to the blockchain. Make
 ### Transaction signing
 
 The second step is supporting signing of transactions. Make sure you can generate a valid signature and a valid signed and encoded transaction. Write a unit tests for this.
+
+### Tests
+
+The tests should be put in `tests/X` where `X` is the name of the blockchain. All C++ code needs to be unit tested. Make sure the tests pass by running `build/tests/tests` after building.
+
+The C++ implementation with tests should be the first commit of your PR.
 
 ## C Interface
 
