@@ -42,7 +42,9 @@ For an example of this have a look at Tendermint's [Addres.h](https://github.com
 
 ### Transaction signing
 
-The second step is supporting signing of transactions. Make sure you can generate a valid signature and a valid signed and encoded transaction. Write a unit tests for this.
+The second step is supporting signing of transactions. Create `src/Blockchain/Signer.h` and `src/Blockchain/Signer.cpp` where `Blockchain ` is the blockchain name. Make sure you can generate a valid signature and a valid signed and encoded transaction. Write a unit tests for this.
+
+For an example of this have a look at Binance's [Signer.h](https://github.com/TrustWallet/wallet-core/blob/master/src/Binance/Signer.h) and [Signer.cpp](https://github.com/TrustWallet/wallet-core/blob/master/src/Binance/Signer.cpp).
 
 ### Tests
 
