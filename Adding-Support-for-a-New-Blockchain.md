@@ -6,7 +6,37 @@ Don't just dump an existing codebase in the repo: the code needs to follow the c
 
 ### Address encoding/decoding
 
-The first step is to support the address format specific to the blockchain. Make sure you can parse a string representation of an address and detect invalid addresses. Write unit tests for this. Also make sure that you can derive an address string from a private key. Write unit tests for this as well.
+The first step is to support the address format specific to the blockchain. Create `src/Blockchain/Address.h` and `src/Blockchain/Address.cpp` where `Blockchain ` is the blockchain name. Put this in the header file:
+
+```
+// Copyright © 2017-2019 Trust.
+//
+// This file is part of Trust. The full Trust copyright notice, including
+// terms governing use, modification, and redistribution, is contained in the
+// file LICENSE at the root of the source code distribution tree.
+
+#pragma once
+
+namespace TW {
+namespace Blockchain {
+
+class Address {
+    /// Determines whether a string makes a valid address.
+    static bool isValid(const std::string& string);
+
+    /// Initializes an address from a string representation.
+    Address(const std::string& string);
+
+    /// Initializes an address from a public key.
+    Address(const PublicKey& publicKey);
+};
+
+}} // namespace
+```
+
+At minimum the address needs a string validation static method, a string constructor, and a constructor from a public key. Make sure you can parse a string representation of an address and detect invalid addresses. Write unit tests for this. Also make sure that you can derive an address string from a private key. Write unit tests for this as well.
+
+For an example of this have a look at Tendermint's [Addres.h](https://github.com/TrustWallet/wallet-core/blob/master/src/Tendermint/Address.h) and [Address.cpp](https://github.com/TrustWallet/wallet-core/blob/master/src/Tendermint/Address.cpp).
 
 ### Transaction signing
 
