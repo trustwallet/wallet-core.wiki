@@ -1,3 +1,5 @@
+If you haven't, start by reading the [guide to contributing](https://github.com/TrustWallet/wallet-core/blob/master/docs/Contributing.md).
+
 ## C++ Implementation
 
 Start by implementing the required functionality in C++. The code should be put in the `src/X` folder where `X` is the name of the Blockchain.
