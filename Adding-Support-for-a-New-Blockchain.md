@@ -20,7 +20,7 @@ The C++ implementation with tests should be the first commit of your PR.
 
 ## C Interface
 
-After your are satisfied with your C++ implementation write a C interface for it. The C interface needs to be as small as possible so that clients don't need to worry about implementation details. If you are implementing blockchain `X` create a `TWXAddress.h` to handle addresses associated to the blockchain and `TWXSigner.h` to handle transaction signing. Try reusing existing Protobuf models, in particular `Bitcoin::SigningInput` and `Bitcoin::SigningOutput`.
+Once you are satisfied with your C++ implementation write a C interface for it. The C interface needs to be as small as possible so that clients don't need to worry about implementation details. If you are implementing blockchain `X` create a `TWXAddress.h` to handle addresses associated to the blockchain and `TWXSigner.h` to handle transaction signing. Try reusing existing Protobuf models, in particular `Bitcoin::SigningInput` and `Bitcoin::SigningOutput`.
 
 Add relevant constants in `TWCointType`, `TWP2SHPrefix`, `TWEthereymChainID`, etc. as necessary. Make this the second commit of your PR.
 
