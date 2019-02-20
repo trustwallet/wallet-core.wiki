@@ -67,4 +67,8 @@ Add relevant constants in `TWCointType`, `TWP2SHPrefix`, `TWEthereymChainID`, `T
 
 ## Generate code
 
-Lastly, generate the idiomatic interface code. Run `codegen/bin/codegen` and make this the third commit of your PR. Make sure the Android and iOS projects run and their tests pass. Add integration tests for your blockchain if you think it is necessary, for instance if your interface is different than other blockchain interfaces.
+Lastly, generate the idiomatic interface code by running `codegen/bin/codegen`. Currently the iOS project requires manual updates when new files are added. Please open the Xcode project in the `swift` folder and add any new files (sorted by name). Make sure the Android and iOS projects run and their tests pass.
+
+Add integration tests for your blockchain if you think it is necessary, for instance if your interface is different than other blockchain interfaces.
+
+Make this the third commit of your PR.
