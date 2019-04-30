@@ -21,8 +21,7 @@ The first step is to support the address format specific to the blockchain. Crea
 
 #pragma once
 
-namespace TW {
-namespace Blockchain {
+namespace TW::Blockchain {
 
 class Address {
     /// Determines whether a string makes a valid address.
@@ -38,14 +37,14 @@ class Address {
     std::string string() const;
 };
 
-}} // namespace
+} // namespace TW::Blockchain
 ```
 
 Replace `Blockchain` with the actual blockchain name.
 
 At minimum the address needs a string validation static method, a string constructor, a constructor from a public key, and a method to convert back to a string. Make sure you can parse a string representation of an address and detect invalid addresses. Write unit tests for this. Also make sure that you can derive an address string from a private key. Write unit tests for this as well.
 
-For an example of this have a look at Tendermint's [Addres.h](https://github.com/TrustWallet/wallet-core/blob/master/src/Tendermint/Address.h) and [Address.cpp](https://github.com/TrustWallet/wallet-core/blob/master/src/Tendermint/Address.cpp).
+For an example of this have a look at Cosmos [Address.h](https://github.com/TrustWallet/wallet-core/blob/master/src/Cosmos/Address.h) and [Address.cpp](https://github.com/TrustWallet/wallet-core/blob/master/src/Cosmos/Address.cpp).
 
 ### Transaction signing
 
@@ -67,8 +66,6 @@ Add relevant constants in `TWCointType`, `TWP2SHPrefix`, `TWEthereymChainID`, `T
 
 ## Generate code
 
-Lastly, generate the idiomatic interface code by running `codegen/bin/codegen`. Currently the iOS project requires manual updates when new files are added. Please open the Xcode project in the `swift` folder and add any new files (sorted by name). Make sure the Android and iOS projects run and their tests pass.
-
-Add integration tests for your blockchain if you think it is necessary, for instance if your interface is different than other blockchain interfaces.
+Lastly, generate the idiomatic interface code by running `tools/generate-files`. Add integration tests for your blockchain if you think it is necessary, for instance if your interface is different than other blockchain interfaces.
 
 Make this the third commit of your PR.
