@@ -1,8 +1,12 @@
-If you haven't, start by reading the [guide to contributing](https://github.com/TrustWallet/wallet-core/blob/master/docs/Contributing.md).
+If you haven't, start by reading the [guide to contributing](https://github.com/TrustWallet/wallet-core/blob/master/docs/Contributing.md). In particular the [Blockchain Checklist](https://github.com/TrustWallet/wallet-core/blob/master/docs/Contributing.md#blockchain-checklist).
+
+## Blockchain definitions
+
+Start by adding the blockchain definition to the `coins.json` file. Then run `tools/generate-files` to generate the C++ code from that.
 
 ## C++ Implementation
 
-Start by implementing the required functionality in C++. The code should be put in the `src/X` folder where `X` is the name of the Blockchain.
+Implement the required functionality in C++. The code should be put in the `src/X` folder where `X` is the name of the Blockchain.
 
 Don't just dump an existing codebase in the repo: the code needs to follow the code style and use existing hashing and cryptographic functionality if possible. Adding new dependencies is something we want to avoid at all costs. We want to keep the codebase and the binary library as small as possible.
 
